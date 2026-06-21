@@ -96,3 +96,25 @@ Nest is an MIT-licensed open source project. It can grow thanks to the sponsors 
 ## License
 
 Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+
+
+## Step 1: Install Required Packages
+     Database (PostgreSQL + Prisma)
+       npm install prisma @prisma/client
+       npm install -D prisma
+
+     Authentication
+       npm install @nestjs/jwt
+       npm install @nestjs/passport
+       npm install passport
+       npm install passport-jwt
+       npm install bcrypt
+
+     Validation
+      npm install class-validator
+      npm install class-transformer
+      Config
+npm install @nestjs/config
+API Documentation
+npm install @nestjs/swagger
+swagger-ui-express

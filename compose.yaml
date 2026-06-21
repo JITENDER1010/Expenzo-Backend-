@@ -1,0 +1,10 @@
+services:
+  expenzoapi:
+    image: expenzoapi
+    build:
+      context: expenzo-api
+      dockerfile: ./Dockerfile
+    environment:
+      NODE_ENV: production
+    ports:
+      - 3000:3000
